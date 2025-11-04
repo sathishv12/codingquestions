@@ -15,23 +15,23 @@ namespace codingquestions
 
             #region palindrome madam
 
-            string pal = Console.ReadLine();
+            //string pal = Console.ReadLine();
 
-            char[] arr = pal.ToCharArray();
+            //char[] arr = pal.ToCharArray();
 
-            Array.Reverse(arr);
+            //Array.Reverse(arr);
 
-            string fr = new string(arr);
+            //string fr = new string(arr);
 
-            if (fr == pal)
-            {
-                Console.WriteLine("is palindrome");
-            }
-            else
-            {
+            //if (fr == pal)
+            //{
+            //    Console.WriteLine("is palindrome");
+            //}
+            //else
+            //{
 
-                Console.WriteLine("not a palindrome");
-            }
+            //    Console.WriteLine("not a palindrome");
+            //}
 
 
             #endregion
@@ -39,14 +39,14 @@ namespace codingquestions
             #region factorial 1*2*6*24*120 (5)
 
 
-            int num = 5;
-            int fac = 1;
+            //int num = 5;
+            //int fac = 1;
 
-            for (int i = 1; i <= num; i++)
-            {
-                fac = fac * i;
-            }
-            Console.WriteLine("factorial of num: " + num + "is " + fac);
+            //for (int i = 1; i <= num; i++)
+            //{
+            //    fac = fac * i;
+            //}
+            //Console.WriteLine("factorial of num: " + num + "is " + fac);
 
 
 
@@ -54,21 +54,44 @@ namespace codingquestions
 
             #region fibonacci series 0112345
 
-            int a=0; int b=1; 
-            int n = int.Parse(Console.ReadLine());
-            int fob;
-            Console.Write(a + "" + b);
-            for(int i = 2; i < n; i++)
-            {
-                fob = a + b;
-                a = b;
-                b = fob;
-                Console.Write(b);
+            //int a=0; int b=1; 
+            //int n = int.Parse(Console.ReadLine());
+            //int fob;
+            //Console.Write(a + "" + b);
+            //for(int i = 2; i < n; i++)
+            //{
+            //    fob = a + b;
+            //    a = b;
+            //    b = fob;
+            //    Console.Write(b);
 
-            }
+            //}
 
             #endregion
 
+
+            #region primenumber or not
+
+            int a = int.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
+
+            for (int i = a; i <= b; i++)
+            {
+                int result = 0;
+                for (int j = 1; j <= i; j++)
+                {
+                    if (i % j == 0)
+                        result++;
+                }
+                if (result == 2)
+                {
+                    Console.WriteLine(i);
+                }
+
+            }
+
+
+            #endregion
         }
 
     }
