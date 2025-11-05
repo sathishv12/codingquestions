@@ -68,31 +68,52 @@ namespace codingquestions
             //}
 
             #endregion
-
-
+           
             #region primenumber or not
 
-            int a = int.Parse(Console.ReadLine());
-            int b = int.Parse(Console.ReadLine());
+            int n = int.Parse(Console.ReadLine());  // Example: 5
+            int result = 0;
 
-            for (int i = a; i <= b; i++)
+            for (int i = 1; i <= n; i++)
             {
-                int result = 0;
-                for (int j = 1; j <= i; j++)
+                if (n % i == 0)
                 {
-                    if (i % j == 0)
-                        result++;
+                    result++;
                 }
-                if (result == 2)
-                {
-                    Console.WriteLine(i);
-                }
+            }
 
+            if (result == 2)
+            {
+                Console.WriteLine("Prime Number");
+            }
+            else
+            {
+                Console.WriteLine("Not Prime Number");
             }
 
 
             #endregion
-        }
 
-    }
-}
+            //string reverse = Console.ReadLine();
+            //char[] arr = reverse.ToCharArray();
+            //Array.Reverse(arr);
+            //Console.WriteLine(arr);
+
+            //string input = "********";
+            //string rever = "";
+
+            //for (int i = input.Length -1; i>=0;i--)
+            //{
+            //    rever += input[i];
+
+
+            //    Console.WriteLine(rever);
+
+            //}
+
+
+
+
+        }
+     }
+ }
